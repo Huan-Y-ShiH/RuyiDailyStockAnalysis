@@ -1,0 +1,16 @@
+.venv/
+.env
+key.txt
+.env.bak
+__pycache__/
+*.pyc
+node_modules/
+.vite/
+*.tsbuildinfo
+dist/
+reports/
+data/
+logs/
+TempExeCodeFile/
+.DS_Store
+*.log
